@@ -11,3 +11,7 @@ Tertarik pada administrasi sistem Linux, kolaborasi kode terbuka, dan otomasi wo
 ## Perangkat & Teknologi
 - Linux Mint (CLI / Bash)
 - Git & GitHub
+
+## Kontak
+- Email: kazeoname@gmail.com
+- GitHub: https://github.com/Kazeo12
