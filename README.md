@@ -8,6 +8,6 @@
 ## Ketertarikan Open Source
 Tertarik pada administrasi sistem Linux, kolaborasi kode terbuka, dan otomasi workflow pengembangan perangkat lunak.
 
-## Tools & Teknologi
+## Perangkat & Teknologi
 - Linux Mint (CLI / Bash)
 - Git & GitHub
